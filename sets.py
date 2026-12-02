@@ -1,0 +1,21 @@
+b1={"apple","bannana","mango","apple","grape"}
+b2={"mango","kiwi","bannana","kiwi"}
+print("basket 1",b1)
+print("basket 2",b2)
+b1.add("orange")
+print("basket 1 after adding orange",b1)
+cf=b1.intersection(b2)
+print("fruits in both baskets",cf)
+import array as a
+fc=a.array("i",[3,5,2,4])
+print("fruits counts arrays",fc)
+fc.insert(0,1)
+fc.append(6)
+print("fruits count after adding items",fc)
+co4=fc.count(4)
+print("number of times 4 appears ",co4)
+fc.reverse()
+print("reversed fruits counts arrays",fc)
+print("")
+print("class fruit basket organiser")
+print("basket 1",b1)
